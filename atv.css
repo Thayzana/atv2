@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+    margin: 5px;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Montserrat, sans-serif;
+    background-color: rgb(211, 228, 245);
+    border-radius: 10px;
+}
+
+p:hover {
+    text-decoration-line: underline;
+    text-decoration-color: black;
+}
+
